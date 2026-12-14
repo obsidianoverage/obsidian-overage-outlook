@@ -9,7 +9,7 @@
     <title>Obsidian Overage Outlook — Surplus Funds Help</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,500;1,6..72,600&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
     <style>
       :root {
         --bg: #ffffff;
@@ -46,7 +46,7 @@
       html { scroll-behavior: smooth; }
       body {
         margin: 0;
-        font-family: "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
+        font-family: "Poppins", "Avenir Next", Avenir, "Century Gothic", system-ui, -apple-system, "Segoe UI", sans-serif;
         background: var(--bg);
         color: var(--ink);
         line-height: 1.6;
@@ -70,15 +70,14 @@
       }
       .logo-card img { display: block; width: 100%; height: auto; }
       .hero h1 {
-        font-family: "Newsreader", Georgia, serif;
         font-weight: 600;
-        font-size: clamp(2rem, 6vw, 3.1rem);
-        line-height: 1.08;
-        letter-spacing: -0.02em;
+        font-size: clamp(1.9rem, 5.6vw, 2.9rem);
+        line-height: 1.18;
+        letter-spacing: -0.01em;
         margin: 34px auto 14px;
         max-width: 16ch;
       }
-      .hero h1 em { font-style: italic; color: var(--purple); }
+      .hero h1 em { font-style: normal; color: var(--purple); }
       .hero > p {
         font-size: 1.08rem;
         color: var(--ink-2);
@@ -92,7 +91,7 @@
       .btn {
         display: inline-flex; align-items: center; justify-content: center; gap: 8px;
         min-height: 48px; padding: 12px 22px; border-radius: 999px;
-        font-weight: 700; font-size: 0.98rem; text-decoration: none; border: 1px solid transparent;
+        font-weight: 600; font-size: 0.95rem; letter-spacing: 0.01em; text-decoration: none; border: 1px solid transparent;
         cursor: pointer; font-family: inherit;
       }
       .btn-primary { background: var(--btn-bg); color: var(--btn-ink); }
@@ -100,13 +99,13 @@
       @media (prefers-color-scheme: dark) { .btn-primary:hover { background: #6d28d9; } }
       .btn-ghost { background: transparent; color: var(--ink); border-color: var(--line); }
       .btn-ghost:hover { border-color: var(--purple); color: var(--purple); }
-      .based { margin-top: 16px; font-size: 0.88rem; color: var(--ink-3); font-weight: 600; }
+      .based { margin-top: 18px; font-size: 0.85rem; color: var(--ink-3); font-weight: 400; letter-spacing: 0.14em; text-transform: uppercase; }
       .based .sep { margin: 0 6px; opacity: 0.6; }
 
       /* Sections */
       section { padding: 38px 0 4px; }
       h2 {
-        font-size: 1.35rem; font-weight: 800; letter-spacing: -0.02em;
+        font-size: 1.32rem; font-weight: 600; letter-spacing: -0.01em;
         margin: 0 0 12px; line-height: 1.25;
       }
       section p { color: var(--ink-2); margin: 0 0 12px; font-size: 1rem; }
@@ -132,10 +131,10 @@
         flex: 0 0 auto; width: 38px; height: 38px; border-radius: 50%;
         background: var(--purple-wash); color: var(--purple-deep);
         display: flex; align-items: center; justify-content: center;
-        font-weight: 800; font-size: 0.95rem; margin-top: 2px;
+        font-weight: 600; font-size: 0.95rem; margin-top: 2px;
       }
       @media (prefers-color-scheme: dark) { .step-num { color: var(--purple); } }
-      .steps h3 { margin: 0 0 4px; font-size: 1.02rem; font-weight: 800; }
+      .steps h3 { margin: 0 0 4px; font-size: 1.02rem; font-weight: 600; }
       .steps p { margin: 0; font-size: 0.97rem; }
 
       .who { list-style: none; margin: 4px 0 0; padding: 0; }
@@ -171,7 +170,7 @@
       .contact h2 { color: #fff; margin-bottom: 8px; }
       .contact p { color: #c9c2d6; max-width: 48ch; margin: 0 auto 20px; }
       .contact .email {
-        display: block; font-weight: 800; font-size: clamp(1.05rem, 4.5vw, 1.35rem);
+        display: block; font-weight: 600; font-size: clamp(1.05rem, 4.5vw, 1.35rem);
         color: #fff; text-decoration: none; word-break: break-all; margin-bottom: 18px;
       }
       .contact .email:hover { color: #c4b5fd; }
@@ -180,14 +179,14 @@
       .btn-light:hover { background: #6d28d9; }
       .btn-outline-light { background: transparent; color: #fff; border-color: rgba(255,255,255,0.28); }
       .btn-outline-light:hover { border-color: #fff; }
-      .copied { font-size: 0.88rem; color: #a78bfa; font-weight: 700; min-height: 1.4em; margin: 12px auto 0; }
+      .copied { font-size: 0.88rem; color: #a78bfa; font-weight: 500; letter-spacing: 0.04em; min-height: 1.4em; margin: 12px auto 0; }
 
       footer {
         padding: 28px 0 36px; text-align: center;
         color: var(--ink-3); font-size: 0.88rem;
       }
       footer p { margin: 0; }
-      footer .fname { font-weight: 800; color: var(--ink-2); }
+      footer .fname { font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; font-size: 0.82rem; color: var(--ink-2); }
       footer a { text-decoration: none; font-weight: 600; }
       footer a:hover { text-decoration: underline; }
 
