@@ -171,9 +171,15 @@
       .contact p { color: #c9c2d6; max-width: 48ch; margin: 0 auto 20px; }
       .contact .email {
         display: block; font-weight: 600; font-size: clamp(1.05rem, 4.5vw, 1.35rem);
-        color: #fff; text-decoration: none; word-break: break-all; margin-bottom: 18px;
+        color: #fff; text-decoration: none; word-break: break-all; margin-bottom: 4px;
       }
       .contact .email:hover { color: #c4b5fd; }
+      .contact .phone {
+        display: inline-block; font-weight: 500; font-size: 1.08rem;
+        color: #c4b5fd; text-decoration: none; letter-spacing: 0.02em;
+        padding: 6px 10px; margin-bottom: 12px;
+      }
+      .contact .phone:hover { color: #fff; }
       .contact-actions { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
       .btn-light { background: #7c3aed; color: #fff; }
       .btn-light:hover { background: #6d28d9; }
@@ -296,6 +302,7 @@
         <h2>Get in touch</h2>
         <p>The fastest way to start is an email. Include the property address and your phone number if you'd like a call back.</p>
         <a class="email" href="mailto:info@obsidianoverage.org">info@obsidianoverage.org</a>
+        <a class="phone" href="tel:+16129992091" aria-label="Call Obsidian Overage Outlook at (612) 999-2091">(612) 999-2091</a>
         <div class="contact-actions">
           <a class="btn btn-light" href="mailto:info@obsidianoverage.org?subject=Do%20I%20have%20an%20overage%3F">Email Obsidian Overage Outlook</a>
           <button class="btn btn-outline-light" type="button" id="copyBtn">Copy email address</button>
@@ -305,7 +312,7 @@
 
       <footer>
         <p><span class="fname">Obsidian Overage Outlook</span> · Minnesota<br />
-        <a href="mailto:info@obsidianoverage.org">info@obsidianoverage.org</a> · obsidianoverage.org</p>
+        <a href="mailto:info@obsidianoverage.org">info@obsidianoverage.org</a> · <a href="tel:+16129992091" aria-label="Call Obsidian Overage Outlook at (612) 999-2091">(612) 999-2091</a> · obsidianoverage.org</p>
       </footer>
     </main>
 
